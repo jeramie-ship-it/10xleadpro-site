@@ -1,0 +1,26 @@
+# Commercial-use and output-rights terms: Kling O3 on fal.ai (Week 3G)
+
+Read 2026-11-14. Method: the pages were fetched through a page reader that returns excerpts, so quotes below are fragments as returned, not full clauses. **This is not legal advice; Jeramie should read the full terms before any public use.** Nothing here approves publication (Week 1 rule: nothing is published).
+
+## Sources
+- fal.ai Terms of Service: https://fal.ai/terms
+- Model page: https://fal.ai/models/fal-ai/kling-video/o3/standard/reference-to-video (and its `/llms.txt`, `/api`)
+
+## What the pages say
+| Topic | Quote (fragment) | Where | Status |
+|---|---|---|---|
+| Commercial use, model page | Tag "Commercial use" beside "Inference" and "Partner"; "The page gives no detail on what it permits." | model page | tag only, no licence text: **NOT VERIFIED** what it permits |
+| Kling's own terms | Page has no Kling-specific terms link; footer links to fal's Terms and Privacy only | model page | **NOT VERIFIED**: Kling (Kuaishou) licence for outputs not found |
+| Who owns outputs | "Customer owns and retains all right, title, and interest in and to the Customer Input." (inputs only); "The terms do not expressly state who owns generated outputs." (reader's note); 4(c): "...entitle Company to any intellectual property rights in any Output Content" (fragment) | ToS 6(b), 4(c) | outputs ownership **NOT VERIFIED**; fal does not claim IP in outputs per 4(c) fragment |
+| Use permitted | "for your own personal or internal business use" | ToS 4(a) | read in full before commercial publishing: **NOT VERIFIED** whether publishing on YouTube counts |
+| Output confidentiality | "Customer's Confidential Information includes Customer Input and Output Content generated for Customer." | ToS 7(a) | favourable |
+| Third-party models | "Your access to and use of such Third-Party Materials may be subject to additional terms, conditions, and policies" | ToS 14(b) | Kling is a third-party model: additional terms apply, **not read** |
+| Restrictions | "use or access any Third-Party Materials or any outputs derived from such materials to develop..." (cut off); "generate or use content in a way that replicates or closely mimics the original assets"; "develop any scripts or software applications that interact with or integrate with the Services" | ToS 14(c), 6(e)(ix) | the last clause read literally could cover API integrations; the fragment is cut off, **NOT VERIFIED** how it applies (the API is fal's documented product) |
+| Retention | "Both input uploads and output media are subject to the same retention controls" (retention configurable, no default stated); "Expired files are permanently deleted" | fal docs (CDN/storage) | download clips at once; outputs may expire |
+| Safety checker | `enable_safety_checker` default true; disabling needs account authorisation | model schema | left on |
+
+## What this means for Lantern (decisions, not approvals)
+1. Treat outputs as **rights-unverified** until Jeramie reads the ToS in full and Kling's partner terms. The brief's no-publish rule already holds.
+2. Inputs are our own synthetic stills (no real person, no frontal face); no third-party IP is supplied.
+3. No watermark or attribution requirement was found (not exhaustively searched).
+4. Record in any later approval record: provider, model id, request id, date, and that commercial rights were NOT VERIFIED at generation time.
